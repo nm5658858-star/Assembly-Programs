@@ -1,0 +1,84 @@
+INCLUDE Irvine32.inc
+INCLUDELIB Irvine32.lib
+
+; these two lines are only necessary if you're not using Visual Studio
+INCLUDELIB kernel32.lib
+INCLUDELIB user32.lib
+.data
+    msg byte "SAIF",0
+.code
+main proc
+mov edx, offset msg
+call writestring
+call crlf
+call clrscr
+mov eax, 500
+call delay
+mov al, 'S'
+call writechar
+mov eax, 500
+call delay
+mov al, 'A'
+call writechar
+mov eax, 500
+call delay
+mov al, 'B'
+call writechar
+mov eax, 500
+call delay
+mov al, 'A'
+call writechar
+call delay
+mov eax, 500
+call delay
+mov al, ' '
+call writechar 
+mov eax, 500
+call delay
+mov al, 'B'
+call writechar
+mov eax, 500
+call delay
+mov al, 'U'
+call writechar
+mov eax, 500
+call delay
+mov al, 'B'
+call writechar
+mov eax, 500
+call delay
+mov al, 'U'
+call writechar
+call delay
+
+mov eax, 500
+call delay
+mov al, ' '
+call writechar 
+mov eax, 500
+call delay
+mov al, 'R'
+call writechar
+mov eax, 500
+call delay
+mov al, 'A'
+call writechar
+mov eax, 500
+call delay
+mov al, 'A'
+call writechar
+mov eax, 500
+call delay
+mov al, 'N'
+call writechar
+call delay
+mov eax, 500
+call delay
+mov al, 'I'
+call writechar
+call delay
+; mov edx, offset msg
+; call writestring
+exit
+main endp
+end main 
